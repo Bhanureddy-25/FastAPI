@@ -57,25 +57,20 @@ def get_products(db:Database):
         )
         return cursor.fetchall()
 
-@app.get("/products/{product_id}")
+@app.get('/products/{product_id}')
 def get_product(product_id:int,db:Database):
     with db.cursor(dictionary=True) as cursor:
         cursor.execute(
             """SELECT id,name,brand,price,image,category,budget,
-            rating from catalog_products where id=%s""",
+            rating from catalog_products where id =%s""",
             (product_id,),
         )
         product = cursor.fetchone()
     if product is None:
         raise HTTPException(status_code=404,
                             detail="Product not found")
-
-
     return product
 
-
-
-    
 
 if __name__ == "__main__":
     import uvicorn
