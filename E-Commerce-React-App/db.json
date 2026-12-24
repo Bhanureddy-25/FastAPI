@@ -1,0 +1,249 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "name": "teja",
+      "email": "teja@gmail.com",
+      "password": "admin123"
+    },
+    {
+      "name": "saiteja",
+      "email": "sairam@gmail.com",
+      "password": "admin123",
+      "id": "OIPiHu2MqMY"
+    }
+  ],
+  "products": [
+    {
+      "id": "1",
+      "name": "Sony WH-1000XM5 Headphones",
+      "brand": "Sony",
+      "category": "Electronics",
+      "budget": "High",
+      "image": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e",
+      "description": "Premium wireless headphones with industry-leading noise cancellation and 30-hour battery life.",
+      "deliveryTime": "2-3 Days",
+      "warranty": "1 Year",
+      "rating": 4.7,
+      "price": 26990,
+      "stock": 25,
+      "currency": "INR",
+      "highlight": "Noise Cancellation",
+      "color": "Black",
+      "features": [
+        "Active Noise Cancellation",
+        "30 Hour Battery",
+        "Bluetooth 5.2",
+        "Fast Charging"
+      ]
+    },
+    {
+      "id": "2",
+      "name": "Nike Air Max Running Shoes",
+      "brand": "Nike",
+      "category": "Footwear",
+      "budget": "Medium",
+      "image": "https://images.unsplash.com/photo-1542291026-7eec264c27ff",
+      "description": "Lightweight and comfortable running shoes with cushioned air sole for everyday performance.",
+      "deliveryTime": "3-5 Days",
+      "warranty": "6 Months",
+      "rating": 4.8,
+      "price": 8995,
+      "stock": 40,
+      "currency": "INR",
+      "highlight": "Air Cushioning",
+      "color": "Red",
+      "features": [
+        "Breathable Mesh",
+        "Air Cushion Sole",
+        "Lightweight Design",
+        "Durable Grip"
+      ]
+    },
+    {
+      "id": "3",
+      "name": "Apple iPhone 15",
+      "brand": "Apple",
+      "category": "Electronics",
+      "budget": "High",
+      "image": "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9",
+      "description": "A powerful smartphone with an advanced dual-camera system and all-day battery life.",
+      "deliveryTime": "2-4 Days",
+      "warranty": "1 Year",
+      "rating": 4.9,
+      "price": 69900,
+      "stock": 15,
+      "currency": "INR",
+      "highlight": "Dynamic Island Display",
+      "color": "Blue",
+      "features": [
+        "48MP Camera",
+        "A16 Bionic Chip",
+        "USB-C Charging",
+        "Ceramic Shield Glass"
+      ]
+    },
+    {
+      "id": "4",
+      "name": "Fossil Classic Analog Watch",
+      "brand": "Fossil",
+      "category": "Accessories",
+      "budget": "Medium",
+      "image": "https://images.unsplash.com/photo-1523275335684-37898b6baf30",
+      "description": "A timeless analog watch with a stainless steel case and genuine leather strap.",
+      "deliveryTime": "3-5 Days",
+      "warranty": "2 Years",
+      "rating": 4.5,
+      "price": 9495,
+      "stock": 30,
+      "currency": "INR",
+      "highlight": "Genuine Leather Strap",
+      "color": "Brown",
+      "features": [
+        "Stainless Steel Case",
+        "Water Resistant",
+        "Quartz Movement",
+        "Scratch Resistant Glass"
+      ]
+    },
+    {
+      "id": "5",
+      "name": "Ray-Ban Aviator Sunglasses",
+      "brand": "Ray-Ban",
+      "category": "Accessories",
+      "budget": "Medium",
+      "image": "https://images.unsplash.com/photo-1572635196237-14b3f281503f",
+      "description": "Iconic aviator sunglasses with UV protection and a lightweight metal frame.",
+      "deliveryTime": "3-5 Days",
+      "warranty": "1 Year",
+      "rating": 4.6,
+      "price": 7990,
+      "stock": 50,
+      "currency": "INR",
+      "highlight": "100% UV Protection",
+      "color": "Gold",
+      "features": [
+        "Metal Frame",
+        "UV400 Lenses",
+        "Adjustable Nose Pads",
+        "Includes Case"
+      ]
+    },
+    {
+      "id": "6",
+      "name": "Dell XPS 15 Laptop",
+      "brand": "Dell",
+      "category": "Electronics",
+      "budget": "High",
+      "image": "https://images.unsplash.com/photo-1496181133206-80ce9b88a853",
+      "description": "A high-performance laptop with a stunning display, built for creators and professionals.",
+      "deliveryTime": "4-7 Days",
+      "warranty": "2 Years",
+      "rating": 4.8,
+      "price": 145000,
+      "stock": 10,
+      "currency": "INR",
+      "highlight": "OLED Display",
+      "color": "Silver",
+      "features": [
+        "Intel Core i7",
+        "16GB RAM",
+        "512GB SSD",
+        "15.6 Inch OLED Screen"
+      ]
+    },
+    {
+      "id": "7",
+      "name": "Wildcraft Travel Backpack",
+      "brand": "Wildcraft",
+      "category": "Accessories",
+      "budget": "Low",
+      "image": "https://images.unsplash.com/photo-1553062407-98eeb64c6a62",
+      "description": "A spacious and durable backpack ideal for travel, college, and daily use.",
+      "deliveryTime": "2-4 Days",
+      "warranty": "1 Year",
+      "rating": 4.4,
+      "price": 1799,
+      "stock": 100,
+      "currency": "INR",
+      "highlight": "Water Resistant Fabric",
+      "color": "Navy Blue",
+      "features": [
+        "35L Capacity",
+        "Laptop Compartment",
+        "Padded Straps",
+        "Rain Cover"
+      ]
+    },
+    {
+      "id": "8",
+      "name": "Boat Smart Watch",
+      "brand": "Boat",
+      "category": "Electronics",
+      "budget": "Low",
+      "image": "https://images.unsplash.com/photo-1546868871-7041f2a55e12",
+      "description": "A feature-rich smartwatch with fitness tracking and a bright AMOLED display.",
+      "deliveryTime": "2-3 Days",
+      "warranty": "1 Year",
+      "rating": 4.3,
+      "price": 2499,
+      "stock": 80,
+      "currency": "INR",
+      "highlight": "7 Day Battery Life",
+      "color": "Black",
+      "features": [
+        "Heart Rate Monitor",
+        "Sleep Tracking",
+        "100+ Sports Modes",
+        "Bluetooth Calling"
+      ]
+    },
+    {
+      "id": "9",
+      "name": "Adidas Ultraboost Sneakers",
+      "brand": "Adidas",
+      "category": "Footwear",
+      "budget": "High",
+      "image": "https://images.unsplash.com/photo-1491553895911-0055eca6402d",
+      "description": "Premium sneakers with responsive cushioning for long-distance comfort and style.",
+      "deliveryTime": "3-5 Days",
+      "warranty": "6 Months",
+      "rating": 4.7,
+      "price": 15999,
+      "stock": 35,
+      "currency": "INR",
+      "highlight": "Boost Cushioning",
+      "color": "White",
+      "features": [
+        "Primeknit Upper",
+        "Boost Midsole",
+        "Continental Rubber Outsole",
+        "Stretch Fit"
+      ]
+    },
+    {
+      "id": "10",
+      "name": "Levi's Denim Jacket",
+      "brand": "Levi's",
+      "category": "Fashion",
+      "budget": "Medium",
+      "image": "https://images.unsplash.com/photo-1551028719-00167b16eac5",
+      "description": "A classic denim jacket with a timeless fit, perfect for every season.",
+      "deliveryTime": "3-6 Days",
+      "warranty": "No Warranty",
+      "rating": 4.5,
+      "price": 4999,
+      "stock": 60,
+      "currency": "INR",
+      "highlight": "Classic Trucker Fit",
+      "color": "Indigo Blue",
+      "features": [
+        "100% Cotton Denim",
+        "Button Closure",
+        "Chest Pockets",
+        "Machine Washable"
+      ]
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
